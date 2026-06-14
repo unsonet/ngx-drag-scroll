@@ -1,0 +1,15 @@
+{
+  "name": "@unsonet/ngx-drag-scroll",
+  "version": "0.1.0",
+  "description": "Lightweight drag to scroll library for Angular",
+  "originalPackage": "@bfwg/ngx-drag-scroll@18.0.0",
+  "author": {
+    "name": "Fan Jin",
+    "email": "fanjin1989@gmail.com"
+  },
+  "peerDependencies": {
+     "@angular/common": ">=5.0.0 <22.0.0",
+    "@angular/core": ">=5.0.0 <22.0.0"
+  },
+  "sideEffects": false
+}
